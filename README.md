@@ -1,0 +1,2 @@
+# D-ploiement-du-M-canisme-AAA-dans-une-infrastructure-r-seau
+Ce projet consiste à déployer une solution AAA (Authentication, Authorization, Accounting) afin de sécuriser et centraliser la gestion des accès réseau. Il s’appuie sur FreeRADIUS, LDAP et TACACS+, avec une architecture basée sur Docker, pour garantir une authentification fiable, une gestion fine des droits et une traçabilité des activités.
